@@ -128,6 +128,8 @@ namespace LogoKaresz
             {
                 Kocka(a, szin);
                 Oldalaz(a);
+				// váltakozva színezés, szín váltása
+
 				if (szin == szin1)
 				{
 					szin = szin2;
@@ -145,14 +147,22 @@ namespace LogoKaresz
             for (int i = 0; i < sorokszama; i++)
             {
                 Sakksor(a, oszlopok_szama, szin1, szin2);  // fekete-fehér
+                Tollat(fel);
                 Előre(a);
+                Tollat(le);
+
+                // színek cseréje!
+
                 Color temp = szin1;                         // szin1: fekete, szin2: fehér, temp: fekete
                 szin1 = szin2;                              // szin1: fehér, szin2: fehér, temp: fekete
 				szin2 = temp;                              // szin1: fehér, szin2: fekete, (temp: fekete)
+
                 // (szin1, szin2) = (szin2, szin1); C#-ban és Pythonban ilyen is van. Máshol nemigen.
 
             }
+            Tollat(fel);
             Hátra(sorokszama * a); // állapot-átlátszóság
+            Tollat(le);
 		}
 
 		/* Függvények vége */
