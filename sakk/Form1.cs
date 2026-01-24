@@ -157,6 +157,7 @@ namespace LogoKaresz
                 szin1 = szin2;                              // szin1: fehér, szin2: fehér, temp: fekete
 				szin2 = temp;                              // szin1: fehér, szin2: fekete, (temp: fekete)
 
+
                 // (szin1, szin2) = (szin2, szin1); C#-ban és Pythonban ilyen is van. Máshol nemigen.
 
             }
